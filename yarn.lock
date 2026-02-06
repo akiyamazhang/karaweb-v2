@@ -1204,10 +1204,10 @@ cssstyle@^4.1.0:
     "@asamuzakjp/css-color" "^3.1.1"
     rrweb-cssom "^0.8.0"
 
-csstype@^3.1.2:
-  version "3.1.3"
-  resolved "https://registry.npmmirror.com/csstype/-/csstype-3.1.3.tgz#d80ff294d114fb0e6ac500fbf85b60137d7eff81"
-  integrity sha512-M1uQkMl8rQK/szD0LNhtqxIPLpimGm8sOBwU7lLnCpSbTyY3yeU1Vc7l4KT5zT4s/yOxHH5O7tIuuLOCnLADRw==
+csstype@^3.1.2, csstype@^3.2.3:
+  version "3.2.3"
+  resolved "https://registry.yarnpkg.com/csstype/-/csstype-3.2.3.tgz#ec48c0f3e993e50648c86da559e2610995cf989a"
+  integrity sha512-z1HGKcYy2xA8AGQfwrn0PAy+PB7X/GSj3UVJW9qKyn43xWa+gl5nXmU4qqLMRzWVLFC8KusUX8T/0kCiOYpAIQ==
 
 cuid@^2.1.8:
   version "2.1.8"
@@ -1836,6 +1836,11 @@ inferno-vnode-flags@8.2.3:
   resolved "https://registry.npmmirror.com/inferno-vnode-flags/-/inferno-vnode-flags-8.2.3.tgz#1af330303efa2c1c8a028287e158974194f5cf4f"
   integrity sha512-dfC0MIwFv9PCbZCUsuk9ISejFS3fKJODC0rZ/LjxxzE+OrCk+PMwPLsUnGU6O9/jbBnPACVz1BkACDf5LWgU5Q==
 
+inferno-vnode-flags@9.0.11:
+  version "9.0.11"
+  resolved "https://registry.yarnpkg.com/inferno-vnode-flags/-/inferno-vnode-flags-9.0.11.tgz#fea3991ce9c12d122a00bf7fe0d078d4cb75f512"
+  integrity sha512-KDkNjaRxHAcETrz+Lcj6TdKIH2XJJFjLzhFnhNKgYMt/uDEGW9I52qzJSIa92aFk3cABP9FKT4M8ycAxOxGnJQ==
+
 inferno@8.2.3, inferno@^8.2.3:
   version "8.2.3"
   resolved "https://registry.npmmirror.com/inferno/-/inferno-8.2.3.tgz#150cadc898c206c8d05c14e84aa3d4e40d13f819"
@@ -1843,6 +1848,15 @@ inferno@8.2.3, inferno@^8.2.3:
   dependencies:
     csstype "^3.1.2"
     inferno-vnode-flags "8.2.3"
+    opencollective-postinstall "^2.0.3"
+
+inferno@^9.0.11:
+  version "9.0.11"
+  resolved "https://registry.yarnpkg.com/inferno/-/inferno-9.0.11.tgz#4fc9f381c5095dea4bf570956b33b5d64ecfb5cc"
+  integrity sha512-Ul+QryiTL1MC8VkvtUmDoKAQQjPPqNJsJtiAYSB18dc79kkE/b+bppE0bVWYFz/uLxt1bu0fO636t3bPNIxy3w==
+  dependencies:
+    csstype "^3.2.3"
+    inferno-vnode-flags "9.0.11"
     opencollective-postinstall "^2.0.3"
 
 inflight@^1.0.4:
